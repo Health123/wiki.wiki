@@ -5,12 +5,12 @@ templates within the Health123 Platform.
 
 Discussion of the conceptual model.
 
-* [Signals](/Health123/wiki/wiki/Concepts#signals)
-* [Steps](/Health123/wiki/wiki/Concepts#steps)
-* [Documents](/Health123/wiki/wiki/Concepts#documents)
-* [Messages](/Health123/wiki/wiki/Concepts#messages)
-* [Labels](/Health123/wiki/wiki/Concepts#labels)
-* [Callbacks](/Health123/wiki/wiki/Concepts#callbacks)
+* [Signals](/Health123/wiki/wiki/API-Concepts#signals)
+* [Steps](/Health123/wiki/wiki/API-Concepts#steps)
+* [Documents](/Health123/wiki/wiki/API-Concepts#documents)
+* [Messages](/Health123/wiki/wiki/API-Concepts#messages)
+* [Labels](/Health123/wiki/wiki/API-Concepts#labels)
+* [Callbacks](/Health123/wiki/wiki/API-Concepts#callbacks)
 
 ## API Calling Conventions
 
@@ -49,11 +49,11 @@ allowing an abbreviated form of date only.
 This section demontrates actual request and response JSON structure for various
 workflows.
 
-* [Configure biometric types](/Health123/wiki/wiki/Workflows#configure-biometric-types)
-* [Record biometric values](/Health123/wiki/wiki/Workflows#record-biometric-values)
-* [Assign biometric types to a group](/Health123/wiki/wiki/Workflows#assign-to-a-signal-group)
-* [Add goal for biometric target](/Health123/wiki/wiki/Workflows#add-goal-for-biometric-target)
-* [Retrieve previously recorded values](/Health123/wiki/wiki/Workflows#retrieve-previously-recorded-values)
+* [Configure biometric types](/Health123/wiki/wiki/API-Workflows#configure-biometric-types)
+* [Record biometric values](/Health123/wiki/wiki/API-Workflows#record-biometric-values)
+* [Assign biometric types to a group](/Health123/wiki/wiki/API-Workflows#assign-to-a-signal-group)
+* [Add goal for biometric target](/Health123/wiki/wiki/API-Workflows#add-goal-for-biometric-target)
+* [Retrieve previously recorded values](/Health123/wiki/wiki/API-Workflows#retrieve-previously-recorded-values)
 
 ## Endpoint Reference
 
